@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #ffffff;
+  color: #555;
+  /* font-family:sans-serif; */
+  font-weight: 300;
+  font-size: 20px;
+  text-rendering: optimizeLegibility; /*BASICALLY ISSE HOTA KYA HAI KI YEH NA WEBSITE KI RELOADING SPEED BHT ACCHI KAR DETA HAU MIN TIME ME PAGE KHULL JAATA HAI */
+  scroll-behavior: smooth;
+  font-family: "chelsea market";
+}
+
+.row {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+header {
+  background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),  url("https://i.pinimg.com/1200x/39/30/dd/3930ddcefa077677b65cae8a7f7e594c.jpg")
+    center/cover;
+  height: 100vh;
+}
+
+h1 {
+  margin-top: 0px;
+  padding: 0.1rem;
+}
+
+.hero-text-box {
+  position: absolute;
+  width: 1140px;
+  transform: translate(5%, 155%);
+}
+
+.hero-text-box h1{
+    font-size:40px;
+    font-weight:100;
+    letter-spacing: 4px;
+    margin:10px 30px;
+    color:#E67E22
+}
+.btn{
+    margin:10px 30px;
+    /* display:inline-block; */
+    font-size:1.4rem;
+    font-weight:100px
+}
+.btn-hungry{
+  display:inline-block;
+  height:20%;
+  width:15%;
+  background-color: #E67E22;
+  border-radius: 5px;
+  padding:5px;
+  color:#ffffff;
+  border:2px solid orange;
+  transition:background-color 1s ease
+
+}
+a{
+    text-decoration: none;
+}
+.btn-show-more{
+    display:inline-block;
+    height:100%;
+    width:20%;
+    background-color:transparent;
+    opacity:1;
+    border:2px solid #E67E22;
+    color:#ffffff;
+    border-radius: 5px;
+    padding:3px;
+    transition: background-color 1s ease-in-out;
+    
+}
+
+.btn-hungry:hover{
+    background-color:#BA4A00
+}
+.btn-show-more:hover{
+    background-color:#BA4A00
+}
+
+.navbar-main .img{
+  float:left;
+  margin:20px 100px;
+  border-radius:50px
+}
+.navbar-main ul{
+  float:right;
+  display:flex;
+  margin:50px 100px;
+  justify-content:space-between;
+  list-style: none;
+  gap: 50px;
+  ;
+}
+.navbar-main li a{
+  text-decoration:none;
+}
+  
+  
+
+.navbar-main li:hover{
+  border-bottom: 3px solid #E67E22;
+  animation: sliding 2s 0s 1 ease;
+}
+
+.navbar-main li{
+  color:#fff;
+  text-transform: capitalize;
+}
+
+.main-content .days{
+  width:23.8%;
+}
+.main-content{
+  display:flex;
+  justify-content: space-between;
+  margin:0 90px
+}
+.ready{
+  width:23.8%
+}
+.organic{
+  width:23.8%
+}
+.order{
+  width:23.8%
+}
+.content{
+  margin:0 90px
+}
+
+.content h2{
+  margin-top:90px;
+  text-align:center;
+  margin-bottom:30px;
+  letter-spacing: 5px;
+} 
+
+.content hr{
+  transform: translateY(-20px);
+  width:15%;
+  margin:10px auto;
+  height:2px;
+  border-radius: 2px;
+  background-color: #E67E22;
+}
+   
+
+
+.content p{
+  text-align: center;
+  line-height: 120%;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+}
+
+.main-content  .box  .icon{
+  display:block;
+  font-size:500%;
+  color:#E67E22;
+  margin-bottom:2% ;
+}
+.main-content .box{
+  padding:1%;
+  letter-spacing: 1.7%;
+  line-height: 170%;
+}
+
+
+
+
+
+
+
+
+
